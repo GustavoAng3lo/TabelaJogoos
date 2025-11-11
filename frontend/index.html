@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabela Premier League</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Tabela Premier League</h1>
+
+  <div class="form-container">
+    <select id="timeA"></select>
+    <input type="number" id="golsA" min="0" value="0" />
+    <span>x</span>
+    <input type="number" id="golsB" min="0" value="0" />
+    <select id="timeB"></select>
+    <button id="btnAtualizar">Registrar Partida</button>
+  </div>
+
+<table id="tabela">
+    <thead>
+      <tr>
+        <th>Posição</th>
+        <th>Time</th>
+        <th>Pontos</th>
+        <th>Vitórias</th>
+        <th>Empates</th>
+        <th>Derrotas</th>
+        <th>Gols Pró</th>
+        <th>Gols Contra</th>
+        <th>Saldo</th>
+        <th>ÚLT. JOGOS</th> </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="legenda">
+    <span class="legenda-item"><span class="cor-indicador champions"></span> Champions League</span>
+    <span class="legenda-item"><span class="cor-indicador europa"></span> Liga Europa</span>
+    <span class="legenda-item"><span class="cor-indicador rebaixamento"></span> Rebaixamento</span>
+    <span class="legenda-item" style="margin-left: 15px;">
+        <span class="resultado vitoria"></span> Vitória
+        <span class="resultado empate"></span> Empate
+        <span class="resultado derrota"></span> Derrota
+    </span>
+  </div>
+
+  <script src="script.js"></script>
+</body></html>

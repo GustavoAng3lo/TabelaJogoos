@@ -1,0 +1,153 @@
+/* Paleta de Cores (Inspirada no GE) */
+:root {
+  --ge-blue: #0b5ed7; /* Azul Principal */
+  --ge-light-bg: #f5f7fb; /* Fundo Leve */
+  --ge-card-bg: #ffffff; /* Fundo dos Painéis/Tabela */
+  --ge-text: #16202a; /* Texto Escuro */
+  --ge-muted: #6c757d; /* Texto Secundário/Cabeçalho da Tabela */
+  --ge-border: #e3e9f5; /* Bordas Suaves */
+}
+
+/* Reset Básico e Fundo da Página */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: var(--ge-light-bg);
+  color: var(--ge-text);
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: var(--ge-blue);
+  margin-bottom: 30px;
+}
+
+/* Estilo do Formulário de Partidas */
+.form-container {
+  margin: 20px auto;
+  padding: 15px;
+  background: var(--ge-card-bg);
+  border: 1px solid var(--ge-border);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-width: 600px;
+  flex-wrap: wrap;
+}
+
+.form-container select, .form-container input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.form-container input[type="number"] {
+  width: 50px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#btnAtualizar {
+  background-color: var(--ge-blue);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+#btnAtualizar:hover {
+  background-color: #0d6efd; /* Azul um pouco mais claro no hover */
+}
+
+/* Estilo da Tabela de Classificação */
+#tabela {
+  width: 95%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: var(--ge-card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+}
+
+#tabela thead {
+  background-color: var(--ge-light-bg); /* Fundo mais claro para o cabeçalho */
+  color: var(--ge-muted);
+}
+
+#tabela th, #tabela td {
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--ge-border);
+  text-align: center;
+}
+
+#tabela th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+/* Linhas Alternadas e Hover (Efeito de Listra Zebra) */
+#tabela tbody tr:nth-child(even) {
+  background-color: #fafbfd; 
+}
+
+#tabela tbody tr:hover {
+  background-color: #f0f4f9; 
+}
+
+#tabela tbody tr td:nth-child(2) {
+  /* Nome do Time - Mais à esquerda e negrito */
+  text-align: left;
+  font-weight: 600;
+}
+
+/* --- Indicadores de Classificação --- */
+.legenda {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--ge-muted);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cor-indicador, .resultado {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* Cores das Zonas */
+.champions { background-color: #007bff; } /* Azul forte */
+.europa { background-color: #ffc107; }    /* Amarelo/Laranja */
+.rebaixamento { background-color: #dc3545; } /* Vermelho forte */
+
+/* Cores dos Últimos Jogos */
+.vitoria { background-color: #28a745; }   /* Verde */
+.empate { background-color: #6c757d; }    /* Cinza */
+.derrota { background-color: #dc3545; }   /* Vermelho */
+
+/* Estilo para a coluna "Últimos Jogos" na tabela */
+.ultimos-jogos {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+}
